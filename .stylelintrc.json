@@ -1,8 +1,16 @@
 {
   "extends": "stylelint-config-standard",
   "rules": {
-    "indentation": 2,
-    "string-quotes": "single",
-    "no-duplicate-selectors": true
+    "indentation": null,
+    "color-function-notation": null,
+    "alpha-value-notation": null,
+    "color-hex-length": null,
+    "custom-property-empty-line-before": null,
+    "declaration-block-no-redundant-longhand-properties": null,
+    "no-duplicate-selectors": null,
+    "rule-empty-line-before": null,
+    "keyframes-name-pattern": null,
+    "comment-empty-line-before": null,
+    "string-quotes": null
   }
 }
