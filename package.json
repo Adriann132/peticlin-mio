@@ -5,7 +5,7 @@
   "main": "script.js",
   "scripts": {
     "lint": "eslint *.js && stylelint *.css && htmlhint *.html",
-    "validate": "html-validator --file index.html",
+    "validate": "html-validator --file index.html --verbose",
     "test": "jest",
     "check-all": "npm run lint && npm run validate && npm run test"
   },
