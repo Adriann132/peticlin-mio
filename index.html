@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Peticlín - Eventos y Mascotas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- App Container -->
+    <div class="app-container">
+        
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fa-solid fa-paw"></i> Peticlín
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                </div>
+            </div>
+        </header>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="app-main">
+            
+            <!-- HOME VIEW -->
+            <section id="view-home" class="view active">
+                <div class="welcome-section">
+                    <h1>¡Hola, Adrián! 👋</h1>
+                    <p>Descubre eventos increíbles para ti y tus mascotas.</p>
+                </div>
+
+                <div class="section-title">
+                    <h2>Próximos Eventos Cerca</h2>
+                    <a href="#" class="see-all">Ver todos</a>
+                </div>
+
+                <div class="feed-container">
+                    <!-- Card 1 -->
+                    <div class="event-card">
+                        <div class="card-image" style="background-image: url('file:///C:/Users/adria/.gemini/antigravity/brain/1131c160-be5a-486f-9379-4346ec020410/event_dogs_1778499106387.png')">
+                            <div class="date-badge">
+                                <span class="day">15</span>
+                                <span class="month">MAY</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Gran Quedada Perruna en el Parque Central</h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> Parque Central, Zona Norte</p>
+                            <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Únete a una tarde de juegos y premios con toda la comunidad.</p>
+                            <div class="card-footer">
+                                <div class="attendees">
+                                    <div class="avatar-group">
+                                        <div class="avatar small" style="background-color: #ffd1dc;"></div>
+                                        <div class="avatar small" style="background-color: #ffecd1;"></div>
+                                        <div class="avatar small" style="background-color: #c1e1c1;"></div>
+                                        <span class="more-attendees">+24</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-outline attend-btn">Asistiré</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="event-card">
+                        <div class="card-image" style="background-image: url('file:///C:/Users/adria/.gemini/antigravity/brain/1131c160-be5a-486f-9379-4346ec020410/event_cat_1778499121600.png')">
+                            <div class="date-badge">
+                                <span class="day">22</span>
+                                <span class="month">MAY</span>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Exposición Felina "Ronroneos"</h3>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> Centro de Convenciones</p>
+                            <p class="description">Vivamus luctus urna sed urna ultricies ac tempor dui sagittis. Descubre las razas más exóticas y productos especiales.</p>
+                            <div class="card-footer">
+                                <div class="attendees">
+                                    <div class="avatar-group">
+                                        <div class="avatar small" style="background-color: #d1c1e1;"></div>
+                                        <div class="avatar small" style="background-color: #ffd1dc;"></div>
+                                        <span class="more-attendees">+12</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-primary attend-btn">Confirmado ✔</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MAP VIEW -->
+            <section id="view-map" class="view">
+                <div class="map-container" style="background-image: url('file:///C:/Users/adria/.gemini/antigravity/brain/1131c160-be5a-486f-9379-4346ec020410/map_mockup_1778499150039.png')">
+                    <div class="map-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Buscar eventos por zona...">
+                    </div>
+                    
+                    <div class="map-pin pin-1 active">
+                        <div class="pin-icon"><i class="fa-solid fa-paw"></i></div>
+                    </div>
+                    <div class="map-pin pin-2">
+                        <div class="pin-icon"><i class="fa-solid fa-paw"></i></div>
+                    </div>
+                    <div class="map-pin pin-3">
+                        <div class="pin-icon"><i class="fa-solid fa-bone"></i></div>
+                    </div>
+
+                    <div class="map-bottom-card">
+                        <div class="mbc-header">
+                            <h3>Gran Quedada Perruna</h3>
+                            <span class="distance">A 2.5 km</span>
+                        </div>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Parque Central</p>
+                        <button class="btn btn-primary btn-full">Ver Detalles</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PROFILE VIEW -->
+            <section id="view-profile" class="view">
+                <div class="profile-header">
+                    <div class="profile-bg"></div>
+                    <div class="profile-info-container">
+                        <div class="profile-avatar" style="background-image: url('file:///C:/Users/adria/.gemini/antigravity/brain/1131c160-be5a-486f-9379-4346ec020410/user_profile_1778499137193.png')"></div>
+                        <h2>Adrián García</h2>
+                        <p class="bio">Amante de los animales y la naturaleza. 🌿🐾</p>
+                        <div class="profile-stats">
+                            <div class="stat">
+                                <span class="stat-num">12</span>
+                                <span class="stat-label">Eventos</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat">
+                                <span class="stat-num">45</span>
+                                <span class="stat-label">Amigos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-content">
+                    <div class="section-title" style="padding: 0;">
+                        <h2>Mis Mascotas</h2>
+                        <button class="icon-btn-small"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    
+                    <div class="pets-list">
+                        <div class="pet-card">
+                            <div class="pet-avatar" style="background-image: url('file:///C:/Users/adria/.gemini/antigravity/brain/1131c160-be5a-486f-9379-4346ec020410/event_dogs_1778499106387.png'); background-position: center; background-size: cover;"></div>
+                            <div class="pet-info">
+                                <h4>Max</h4>
+                                <span>Golden Retriever, 3 años</span>
+                            </div>
+                        </div>
+                        <div class="pet-card">
+                            <div class="pet-avatar" style="background-image: url('file:///C:/Users/adria/.gemini/antigravity/brain/1131c160-be5a-486f-9379-4346ec020410/event_cat_1778499121600.png'); background-position: center; background-size: cover;"></div>
+                            <div class="pet-info">
+                                <h4>Luna</h4>
+                                <span>Gato Siamés, 1 año</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-title mt-4" style="padding: 0;">
+                        <h2>Mis Próximos Eventos</h2>
+                    </div>
+
+                    <div class="mini-event-list">
+                        <div class="mini-event">
+                            <div class="me-date">
+                                <span class="me-day">22</span>
+                                <span class="me-month">MAY</span>
+                            </div>
+                            <div class="me-details">
+                                <h4>Exposición Felina "Ronroneos"</h4>
+                                <span>Centro de Convenciones</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right text-muted"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- BOTTOM NAVIGATION -->
+        <nav class="bottom-nav">
+            <a href="#" class="nav-item active" data-target="view-home">
+                <i class="fa-solid fa-house"></i>
+                <span>Inicio</span>
+            </a>
+            <a href="#" class="nav-item" data-target="view-map">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <span>Mapa</span>
+            </a>
+            <a href="#" class="nav-item" data-target="view-profile">
+                <i class="fa-solid fa-user"></i>
+                <span>Perfil</span>
+            </a>
+        </nav>
+
+        <!-- FOOTER -->
+        <footer class="app-footer" style="padding: 10px 24px; text-align: center; font-size: 0.8rem; color: #888; background: #fff; border-top: 1px solid #f0f0f0; margin-bottom: 80px;">
+            <p>&copy; 2026 Peticlín. Hecho con ❤️ para tus mascotas.</p>
+        </footer>
+
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
