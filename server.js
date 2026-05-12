@@ -4,8 +4,8 @@ const port = process.env.PORT || 3000;
 
 app.use(express.json());
 
-// Endpoint para sumar dos números
-app.get('/api/sumar', (req, res) => {
+// Endpoint para multiplicar dos números
+app.get('/api/multiplicar', (req, res) => {
     const a = parseFloat(req.query.a);
     const b = parseFloat(req.query.b);
 
@@ -13,13 +13,13 @@ app.get('/api/sumar', (req, res) => {
         return res.status(400).json({ error: 'Por favor, proporciona dos números válidos en los parámetros a y b.' });
     }
 
-    const resultado = a + b;
+    const resultado = a * b;
     res.json({ a, b, resultado });
 });
 
 // Ruta base
 app.get('/', (req, res) => {
-    res.send('API de Peticlín funcionando. Usa /api/sumar?a=5&b=10');
+    res.send('API de Peticlín funcionando. Usa /api/multiplicar?a=5&b=10');
 });
 
 if (require.main === module) {
